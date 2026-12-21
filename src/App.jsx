@@ -49,14 +49,26 @@ const EDUCATION = [
 
 const EXPERIENCES = [
   {
+    period: 'Nov 2026 – Dec 2026',
+    title: 'Software Development Consultant',
+    company: 'Philly AI Lab',
+    location: 'Philadelphia, PA',
+    points: [
+      'Diagnose and troubleshoot software errors to improve CRM system stability and functionality',
+      'Develop and maintain CRM features and backend services to improve system performance',
+      'Conduct software testing and document technical solutions to support deployment and maintenance',
+    ],
+    tags: ['CRM', 'Backend Development', 'Software Testing'],
+  },
+  {
     period: 'May 2026 – Aug 2026',
     title: 'Technologist in Residence',
     company: 'Philly AI Lab',
     location: 'Philadelphia, PA',
     link: 'https://www.linkedin.com/posts/phillytech-ai-buildinpublic-share-7483390707982893057-wT3h/',
     points: [
-      'Built a full-stack AI CRM that captures contacts from voice, images, PDFs, and QR codes',
-      'Developed AI search across 5,000+ contacts using keyword retrieval with LLM reranking',
+      'Built a full-stack AI CRM app that captures contacts from voice, images, PDFs, and QR codes',
+      'Developed AI search across 5,000+ contacts using keyword retrieval and LLM reranking',
       'Integrated Groq, Gemini, Airtable, PDL, and Clerk APIs for automated contact management',
     ],
     tags: ['Full-Stack', 'LLM', 'Groq', 'Gemini', 'Airtable API', 'Clerk'],
@@ -67,11 +79,11 @@ const EXPERIENCES = [
     company: 'The Welcoming Center for New Pennsylvanians',
     location: 'Philadelphia, PA',
     points: [
-      'Extracted 100+ survey and 400+ collector records from SurveyMonkey via Python and Zapier',
+      'Extracted hundreds of surveys and collector records from SurveyMonkey via Python and Zapier',
       'Structured Salesforce objects and tables to organize survey data through API integration',
-      'Wrote SOQL queries and APEX trigger handlers to strengthen Salesforce data integration for ESOL',
+      'Wrote SOQL queries and Apex trigger handlers to strengthen Salesforce data integration for ESOL',
     ],
-    tags: ['Python', 'Zapier', 'Salesforce', 'SOQL', 'APEX'],
+    tags: ['Python', 'Zapier', 'Salesforce', 'SOQL', 'Apex'],
   },
   {
     period: 'Jan 2024 – Apr 2024',
@@ -79,7 +91,7 @@ const EXPERIENCES = [
     company: 'Philadelphia Chinatown Development Corporation',
     location: 'Philadelphia, PA',
     points: [
-      'Supported the VITA team during tax season by diagnosing database issues and resolving inquiries',
+      'Supported VITA program operations by resolving database issues and maintaining data accuracy',
       'Optimized Airtable automation workflows and refined trigger conditions for reliable data processing',
       'Redesigned database schema and UI to streamline client verification and tax preparation',
     ],
@@ -91,79 +103,11 @@ const EXPERIENCES = [
     company: 'Philadelphia Chinatown Development Corporation',
     location: 'Philadelphia, PA',
     points: [
-      'Architected relational schemas and configured Airtable automation workflows for VITA databases',
+      'Engineered relational schemas and configured Airtable automation workflows for VITA databases',
       'Linked tables via primary/foreign keys and improved reporting efficiency through data matching',
       'Secured tax records for 600+ clients using conditional trigger filters and intake form design',
     ],
     tags: ['Airtable', 'Relational Schema', 'Data Integrity'],
-  },
-];
-
-const PROJECTS = [
-  {
-    period: 'Jul 2026 – Aug 2026',
-    title: 'Massachusetts Health Care Access Analysis',
-    type: 'Independent Research',
-    location: 'Philadelphia, PA',
-    link: 'https://github.com/JayTSXF/ma-language-access',
-    points: [
-      'Analyzed 457 Massachusetts ZCTAs in R to evaluate language barriers and healthcare access',
-      'Combined CDC and ACS datasets through APIs while resolving Census data anomalies',
-      'Found strong correlations between uninsurance and limited English proficiency across income groups',
-    ],
-    tags: ['R', 'CDC PLACES', 'ACS / Census API', 'Statistical Analysis'],
-  },
-  {
-    period: 'Jul 2025 – Oct 2025',
-    title: 'Smart MathCalc',
-    type: 'Chrome Extension',
-    location: 'Philadelphia, PA',
-    link: 'https://chromewebstore.google.com/detail/smart-mathcalc/ecjmjnemmpkadompcmmkakcmciibopoc',
-    points: [
-      'Detects math content on any webpage through regex matching and surfaces a floating calculator',
-      'Integrated the WolframAlpha API for arithmetic, algebra, calculus, and linear algebra queries',
-      'Built a draggable UI with 50+ function buttons and debounced MutationObserver DOM monitoring',
-    ],
-    tags: ['JavaScript', 'Chrome API', 'WolframAlpha API'],
-  },
-  {
-    period: 'Jan 2025 – May 2025',
-    title: 'Lux AI',
-    type: 'Kaggle Competition',
-    location: 'Philadelphia, PA',
-    link: 'https://github.com/JayTSXF/Lux-AI',
-    points: [
-      'Trained a PPO reinforcement learning agent for Lux AI Season 3 under partial observability',
-      'Designed custom reward shaping and observation masking to stabilize early-iteration training',
-      'Ran thousands of episodes on a cloud VM using JAX and Flax for parallel environment simulation',
-    ],
-    tags: ['Python', 'Reinforcement Learning', 'PPO', 'JAX', 'Flax'],
-  },
-  {
-    period: 'Oct 2024 – Dec 2024',
-    title: 'Grind Daily',
-    type: 'Web Application',
-    location: 'Philadelphia, PA',
-    link: 'https://grinddaily.onrender.com/',
-    points: [
-      'Designed the MongoDB schema behind user data storage and retrieval for the whole application',
-      'Built the "Forgot Password" flow to automate email verification and password resets',
-      'Implemented the "Friend" feature backend in Node.js for requests, accepts, declines, and lookups',
-    ],
-    tags: ['React', 'Node.js', 'MongoDB', 'JavaScript'],
-  },
-  {
-    period: 'Jan 2024 – May 2024',
-    title: 'NLP for Disaster Tweets',
-    type: 'Machine Learning Model',
-    location: 'Philadelphia, PA',
-    link: 'https://github.com/AndyWang506/NLP-for-Disaster-Tweet',
-    points: [
-      'Classified tweets as disaster-related or not to speed up triage of emergency information',
-      'Preprocessed and normalized text with TF-IDF to improve downstream model accuracy',
-      'Compared k-NN, Logistic Regression, and k-means to evaluate accuracy across data conditions',
-    ],
-    tags: ['Python', 'Machine Learning', 'NLP', 'TF-IDF', 'scikit-learn'],
   },
 ];
 
@@ -172,7 +116,6 @@ const NAV = [
   { href: '#education', label: 'Education' },
   { href: '#skills', label: 'Skills' },
   { href: '#experience', label: 'Experience' },
-  { href: '#projects', label: 'Projects' },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -733,27 +676,6 @@ export default function Portfolio() {
                   location={exp.location}
                   points={exp.points}
                   tags={exp.tags}
-                />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Projects */}
-        <section id="projects" className="py-20 px-6">
-          <div className="max-w-3xl mx-auto">
-            <SectionHeading>Projects</SectionHeading>
-            <div className="space-y-8">
-              {PROJECTS.map((project) => (
-                <TimelineCard
-                  key={project.title}
-                  heading={project.type}
-                  link={project.link}
-                  title={project.title}
-                  meta={project.period}
-                  location={project.location}
-                  points={project.points}
-                  tags={project.tags}
                 />
               ))}
             </div>
